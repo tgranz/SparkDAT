@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SparkDAT | FOSS damage assessment toolkit</title>
+
+    <link rel="icon" type="image/png" href="./src/assets/sparkdat-logo-rounded.png" />
+
+    <!--OpenGraph meta-->
+    <meta property="og:title" content="SparkDAT | FOSS damage assessment toolkit">
+    <meta property="og:description" content="SparkDAT is a free and easier-to-use damage assessment toolkit compared to the official NWS DAT.">
+    <meta property="og:image" content="https://dat.sparkradar.app/src/assets/sparkdat-logo-rounded.png">
+    <meta property="og:url" content="https://dat.sparkradar.app">
+
+    <!--Tabler Icons Webfont-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" />
+</head>
+<body>
+    <div class="toolbar-top">
+      <img src="./src/assets/sparkdat-logo-rounded.png" alt="SparkDAT logo" class="logo">
+      <span class="title">SparkDAT</span>
+      <i class='toolbar-spacer'></i>
+      <i class="toolbar-btn ti ti-triangle-inverted enabled" id="damagePoints-toggle" title="Turn damage points on or off"></i>
+      <i class="toolbar-btn ti ti-line enabled" id="damageLines-toggle" title="Turn damage tracks on or off"></i>
+      <i class="toolbar-btn ti ti-polygon enabled" id="damagePolygons-toggle" title="Turn damage zones on or off"></i>
+    </div>
+
+    <div class="toolbar-bottom">
+      <i class="ti ti-clock"></i>
+      <input type="date" id="startDate" class="toolbar-input" aria-label="Start date">
+      <span>to</span>
+      <input type="date" id="endDate" class="toolbar-input" aria-label="End date">
+      <button id="applyTimeFilter" class="toolbar-btn toolbar-btn-text" style="font-size: 18px; padding: 10px 20px;" title="Apply date filter">Go</button>
+      <i class='toolbar-spacer'></i>
+      <i class="toolbar-btn ti ti-world" id="basemap-toggle" title="Toggle satellite imagery"></i>
+    </div>
+
+    <div id="map"></div>
+    <div class="loader-wrapper">
+      <div class="loader"></div>
+    </div>
+    <script type="module" src="/src/entry.js"></script>
+</body>
+</html>
